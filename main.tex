@@ -1,0 +1,53 @@
+\documentclass[12pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{float}
+
+\geometry{letterpaper, margin=2.5cm}
+
+\title{T\'itulo del Documento}
+
+\author{
+Mario Sosa \\
+Camilo Sierra \\
+Andr\'es G\'omez \\
+Maria Sosa
+}
+
+\date{\today}
+
+\begin{document}
+
+% Portada
+\maketitle
+
+% Salto a la página del índice
+\clearpage
+
+% Índice
+\tableofcontents
+
+% Salto a la página del contenido
+\clearpage
+
+\input{capitulos/introduccion}
+
+\input{capitulos/objetivos}
+
+\input{capitulos/marco_teorico}
+
+\input{capitulos/desarrollo}
+
+\input{capitulos/resultados}
+
+\input{capitulos/conclusiones}
+
+\input{capitulos/referencias}
+
+\end{document}
